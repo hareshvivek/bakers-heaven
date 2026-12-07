@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baker's Heaven | Home bakery in JP Nagar, Bengaluru</title>
+  <meta name="description" content="Baker's Heaven is a home bakery in JP Nagar, Bengaluru. Cakes, cupcakes, desserts, puffs, sweets and homemade ice cream. Eggless and less-sugar options. Custom theme cakes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="top">
+  <div class="wrap header-row">
+    <a href="#top" class="brand" aria-label="Baker's Heaven home">Baker&rsquo;s Heaven</a>
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <a href="#top">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About Us</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-btn" id="headerCartBtn" aria-label="Open cart">
+      <span aria-hidden="true">🛒</span>
+      <span class="cart-btn-text">Cart</span>
+      <span class="badge" id="headerCartCount">0</span>
+    </button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+<!-- ============ HOME / HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow">Home bakery &middot; JP Nagar, Bengaluru</p>
+      <h1>Baker&rsquo;s Heaven</h1>
+      <p class="lead">Fresh cakes, cupcakes and desserts, baked at home by Vasantha for your birthdays, parties and every little celebration.</p>
+      <div class="chips">
+        <span class="chip">Eggless options</span>
+        <span class="chip">Less-sugar on request</span>
+        <span class="chip">Custom theme cakes</span>
+        <span class="chip">Homemade ice cream</span>
+      </div>
+      <div class="hero-cta">
+        <a href="#menu" class="btn btn-primary">Order now</a>
+        <a href="#about" class="btn btn-ghost">Our story</a>
+      </div>
+    </div>
+    <div class="hero-photos" aria-hidden="true">
+      <img class="hp hp1" src="images/rasmalai-cake.jpg" alt="">
+      <img class="hp hp2" src="images/red-velvet-cake.jpg" alt="">
+      <img class="hp hp3" src="images/cupcake-box.jpg" alt="">
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU (Swiggy style) ============ -->
+<section class="menu-section" id="menu">
+  <div class="wrap">
+    <div class="rest-card">
+      <div>
+        <h2 class="rest-name">Baker&rsquo;s Heaven</h2>
+        <p class="rest-meta">Cakes, Cupcakes, Desserts, Puffs, Sweets, Ice Cream</p>
+        <p class="rest-meta">JP Nagar, Bengaluru</p>
+      </div>
+      <div class="rest-pills">
+        <span class="pill"><b>★</b> Loved on Google</span>
+        <span class="pill">🚚 Delivery &amp; Pickup</span>
+        <span class="pill">⏰ Custom cakes: order 1 day ahead</span>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="search">
+        <span aria-hidden="true">🔍</span>
+        <input type="search" id="searchInput" placeholder="Search for cakes, cupcakes, ice cream&hellip;" aria-label="Search the menu">
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="egglessOnly">
+        <span class="toggle-ui" aria-hidden="true"></span>
+        <span>Eggless only</span>
+      </label>
+    </div>
+
+    <div class="menu-layout">
+      <nav class="cat-nav" id="catNav" aria-label="Menu categories"></nav>
+      <div class="menu-list" id="menuList"></div>
+
+      <!-- CART -->
+      <aside class="cart" id="cart" aria-label="Your cart">
+        <div class="cart-head">
+          <h3>Your Cart</h3>
+          <button class="icon-btn cart-close" id="cartClose" aria-label="Close cart">&times;</button>
+        </div>
+        <div class="cart-body" id="cartBody"></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="wrap about-grid">
+    <div class="about-photos" aria-hidden="true">
+      <img src="images/butterfly-cake.jpg" alt="">
+      <img src="images/pineapple-cake.jpg" alt="">
+    </div>
+    <div>
+      <p class="eyebrow">About us</p>
+      <h2 class="h2">Baked at home, with a lot of care</h2>
+      <p>Baker&rsquo;s Heaven is a small home bakery in JP Nagar, run by Vasantha. Every order is baked fresh, not picked off a shelf, so the cakes come out soft, moist and full of real flavour.</p>
+      <p>Customers tell us the same things again and again: the cakes taste fresh, the designs match what they imagined, and Vasantha listens. Bring a Pinterest photo or just an idea, and we&rsquo;ll recreate it.</p>
+      <ul class="ticks">
+        <li>Eggless and less-sugar options on request</li>
+        <li>Theme and custom cakes, including tiered designs</li>
+        <li>Cupcakes, desserts, puffs, sweets and homemade ice cream</li>
+        <li>Perfect for birthdays, anniversaries and office celebrations</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="section section-alt" id="reviews">
+  <div class="wrap">
+    <p class="eyebrow center">Kind words</p>
+    <h2 class="h2 center">What customers say on Google</h2>
+    <div class="reviews" id="reviewGrid"></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2 class="h2">Say hello</h2>
+      <p>Planning something special? Send us a note about your cake, flavour, size and date.</p>
+      <ul class="contact-list">
+        <li><b>📍 Location</b><span>JP Nagar, Bengaluru</span></li>
+        <li><b>📞 Phone / WhatsApp</b><span>Add owner&rsquo;s number here</span></li>
+        <li><b>🕘 Hours</b><span>Add opening hours here</span></li>
+      </ul>
+      <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Baker%27s+Heaven+JP+Nagar+Bengaluru">Open in Google Maps</a>
+    </div>
+    <form class="contact-form" id="contactForm" novalidate>
+      <label>Your name
+        <input type="text" id="cfName" autocomplete="name" required>
+      </label>
+      <label>Phone number
+        <input type="tel" id="cfPhone" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number" required>
+      </label>
+      <label>Message
+        <textarea id="cfMsg" rows="4" placeholder="Tell us about the cake or order you have in mind" required></textarea>
+      </label>
+      <p class="form-error" id="cfError" role="alert" hidden></p>
+      <button type="submit" class="btn btn-primary">Send message</button>
+      <p class="fine">Demo form: your message is not actually sent anywhere.</p>
+      <p class="form-ok" id="cfOk" role="status" hidden>Thank you! This is a demo, so nothing was sent, but this is where the bakery would receive your note.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="brand brand-foot">Baker&rsquo;s Heaven</p>
+    <p>Home bakery &middot; JP Nagar, Bengaluru</p>
+    <p class="fine">Student website project. Orders placed here are a demo and are not sent to the bakery. Prices and some item photos are placeholders. Stock photos are from Unsplash and Wikimedia Commons (see images/CREDITS.txt).</p>
+  </div>
+</footer>
+
+<!-- Mobile cart bar -->
+<button class="cart-bar" id="cartBar" hidden>
+  <span><b id="cartBarCount">0</b> items &middot; <b id="cartBarTotal">₹0</b></span>
+  <span class="cart-bar-cta">View cart ›</span>
+</button>
+<div class="scrim" id="scrim" hidden></div>
+
+<!-- Customise modal -->
+<div class="modal" id="itemModal" role="dialog" aria-modal="true" aria-labelledby="imTitle" hidden>
+  <div class="modal-card">
+    <button class="icon-btn modal-x" data-close aria-label="Close">&times;</button>
+    <h3 id="imTitle"></h3>
+    <p class="modal-desc" id="imDesc"></p>
+    <div id="imSizes" class="group"></div>
+    <div id="imExtras" class="group"></div>
+    <label class="field" id="imMsgWrap">Message / design notes (optional)
+      <input type="text" id="imMsg" maxlength="80" placeholder="e.g. Happy Birthday Riya, butterfly theme">
+    </label>
+    <div class="modal-foot">
+      <div class="stepper" id="imStepper">
+        <button type="button" id="imMinus" aria-label="Decrease">&minus;</button>
+        <span id="imQty">1</span>
+        <button type="button" id="imPlus" aria-label="Increase">+</button>
+      </div>
+      <button class="btn btn-primary grow" id="imAdd">Add item</button>
+    </div>
+  </div>
+</div>
+
+<!-- Checkout overlay -->
+<div class="checkout" id="checkout" role="dialog" aria-modal="true" aria-labelledby="coTitle" hidden>
+  <div class="checkout-card">
+    <div class="checkout-head">
+      <h2 id="coTitle">Checkout</h2>
+      <button class="icon-btn" id="coClose" aria-label="Close checkout">&times;</button>
+    </div>
+
+    <div class="checkout-body" id="coFormView">
+      <form id="coForm" novalidate>
+        <div class="co-grid">
+          <div class="co-left">
+            <h3>1. How do you want it?</h3>
+            <div class="seg" id="modeSeg" role="radiogroup" aria-label="Delivery or pickup">
+              <button type="button" role="radio" aria-checked="true" data-mode="delivery" class="on">🚚 Delivery</button>
+              <button type="button" role="radio" aria-checked="false" data-mode="pickup">🛍️ Pickup</button>
+            </div>
+
+            <h3>2. Your details</h3>
+            <div class="row2">
+              <label class="field">Full name
+                <input type="text" id="coName" autocomplete="name">
+              </label>
+              <label class="field">Mobile number
+                <input type="tel" id="coPhone" inputmode="numeric" autocomplete="tel" placeholder="10 digits">
+              </label>
+            </div>
+
+            <div id="addrWrap">
+              <label class="field">Delivery address
+                <textarea id="coAddr" rows="2" autocomplete="street-address" placeholder="Flat / house no., street, landmark"></textarea>
+              </label>
+              <label class="field">Pincode
+                <input type="text" id="coPin" inputmode="numeric" maxlength="6" placeholder="560078">
+              </label>
+            </div>
+            <p class="fine" id="pickupNote" hidden>You&rsquo;ll collect your order from the bakery in JP Nagar. We&rsquo;ll share the exact address after confirming.</p>
+
+            <h3>3. When do you need it?</h3>
+            <div class="row2">
+              <label class="field">Date
+                <input type="date" id="coDate">
+              </label>
+              <label class="field">Time slot
+                <select id="coSlot">
+                  <option value="">Choose a slot</option>
+                  <option>10 am &ndash; 12 pm</option>
+                  <option>12 pm &ndash; 2 pm</option>
+                  <option>2 pm &ndash; 4 pm</option>
+                  <option>4 pm &ndash; 6 pm</option>
+                  <option>6 pm &ndash; 8 pm</option>
+                </select>
+              </label>
+            </div>
+            <p class="fine" id="dateNote"></p>
+            <label class="field">Notes for the baker (optional)
+              <textarea id="coNotes" rows="2" placeholder="Allergies, candle needed, less sugar, etc."></textarea>
+            </label>
+
+            <h3>4. Payment</h3>
+            <div class="pay" id="payList">
+              <label class="pay-opt"><input type="radio" name="pay" value="UPI" checked><span><b>UPI</b><small>Pay on delivery / pickup via any UPI app</small></span></label>
+              <label class="pay-opt"><input type="radio" name="pay" value="Cash"><span><b>Cash</b><small>Pay when you receive your order</small></span></label>
+              <label class="pay-opt"><input type="radio" name="pay" value="Card"><span><b>Card</b><small>Pay by card on delivery / pickup</small></span></label>
+            </div>
+            <p class="fine">Demo checkout: no payment is taken and nothing is sent to the bakery.</p>
+          </div>
+
+          <div class="co-right">
+            <div class="summary" id="coSummary"></div>
+            <p class="form-error" id="coError" role="alert" hidden></p>
+            <button type="submit" class="btn btn-primary btn-block" id="coPlace">Place order</button>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <div class="checkout-body success" id="coDoneView" hidden>
+      <div class="success-icon" aria-hidden="true">✓</div>
+      <h2>Order placed!</h2>
+      <p class="lead-sm">Thank you, <b id="doneName"></b>. Your order <b id="doneId"></b> is confirmed.</p>
+      <div class="summary" id="doneSummary"></div>
+      <p class="fine">This was a demo order. It has not been sent to the bakery.</p>
+      <button class="btn btn-primary" id="doneBack">Back to menu</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+Photo credits for placeholder images (files starting with "web-")
+
+Wikimedia Commons, licence CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+Images were cropped and resized. Find the author on each file page.
+- web-gulab-jamun.jpg   https://commons.wikimedia.org/wiki/File:Gulab_Jamun_1.jpg
+- web-mysore-pak.jpg    https://commons.wikimedia.org/wiki/File:Ghee_Mysore_Pak.jpg
+- web-laddu.jpg         https://commons.wikimedia.org/wiki/File:Laddu_Sweet.JPG
+- web-veg-puff.jpg      https://commons.wikimedia.org/wiki/File:Chai_and_Veg_Puff.jpg
+- web-paneer-puff.jpg   https://commons.wikimedia.org/wiki/File:Filter_Kaapi_and_Paneer_Puff.jpg
+- web-cheese-puff.jpg   https://commons.wikimedia.org/wiki/File:-2019-12-23_Brie_cheese_puff_pastry_pocket,_Trimingham.JPG
+
+Unsplash (https://unsplash.com/license): the other web-*.jpg cakes, cupcakes, desserts and ice cream.
+
+Photos without the "web-" prefix are the bakery's own.
